@@ -1,0 +1,15 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsFeatureFlags": "EnableWorkerIndexing",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "KEYVAULT_URL": "https://<your-keyvault-name>.vault.azure.net/",
+    "CLIENT_ID": "<your-app-registration-client-id>",
+    "SECRET_NAME": "<name-of-secret-in-keyvault>",
+    "TENANT_ID": "<your-azure-ad-tenant-id>",
+    "SENDER_EMAIL": "alerts@yourdomain.com",
+    "data_platform_notifications": "team-data-platform@yourdomain.com",
+    "security_notifications": "security@yourdomain.com"
+  }
+}
